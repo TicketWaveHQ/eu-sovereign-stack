@@ -8,7 +8,7 @@ Most "EU-friendly" vendor pages tell you a region is *supported*. That is not th
 
 **Who it is for:** engineers and operators who need to prove, in a procurement questionnaire, a data protection impact assessment or a customer's security review, exactly **where** identifying personal data lives, **who** processes it, and **which regulator** has authority over it.
 
-British English throughout. Curated by [Jordan Gilbert](https://veryseoly.com/jordan) and published by [TicketWave HQ](https://ticketwavehq.com). Contributions welcome, see [Contributing](#contributing).
+British English throughout. Curated by [Jordan Gilbert](https://dacros.com/jordan) and published by [TicketWave HQ](https://ticketwavehq.com). Contributions welcome, see [Contributing](#contributing).
 
 > This is an awesome-list, not legal advice. Region availability, corporate ownership, and transfer mechanisms change. Always verify against the vendor's current Data Processing Agreement and your own regulator's guidance before you rely on anything here.
 
@@ -446,7 +446,7 @@ Open a pull request with the entry in the shape shown in [How to read an entry](
 
 ## Author
 
-Written and maintained by [Jordan Gilbert](https://veryseoly.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)), and published by [TicketWave HQ Ltd](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)). Security reports: see [`SECURITY.md`](SECURITY.md).
+Written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)), and published by [TicketWave HQ Ltd](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)). Security reports: see [`SECURITY.md`](SECURITY.md).
 
 ## Licence
 
