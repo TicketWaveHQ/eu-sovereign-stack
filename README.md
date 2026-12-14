@@ -8,7 +8,7 @@ Most "EU-friendly" vendor pages tell you a region is *supported*. That is not th
 
 **Who it is for:** engineers and operators who need to prove, in a procurement questionnaire, a data protection impact assessment or a customer's security review, exactly **where** identifying personal data lives, **who** processes it, and **which regulator** has authority over it.
 
-British English throughout. Curated by [Jordan Gilbert](https://dacros.com/jordan) and published by [TicketWave HQ](https://ticketwavehq.com). Contributions welcome, see [Contributing](#contributing).
+British English throughout. Curated by [Jordan Gilbert](https://dacros.com/jordan) and published by [TicketWave HQ](https://dacros.com/about). Contributions welcome, see [Contributing](#contributing).
 
 > This is an awesome-list, not legal advice. Region availability, corporate ownership, and transfer mechanisms change. Always verify against the vendor's current Data Processing Agreement and your own regulator's guidance before you rely on anything here.
 
@@ -425,7 +425,7 @@ Copy-ready pieces in this repository: [`examples/vercel.json`](examples/vercel.j
 - **[ticketwavehq.com/data-processors](https://ticketwavehq.com/data-processors)** - a live, public sub-processor register built on the pinning discipline described here, exceptions included. A working reference for what a good disclosure looks like.
 - **[github.com/TicketWaveHQ/uk-gdpr-dpa-templates](https://github.com/TicketWaveHQ/uk-gdpr-dpa-templates)** - plain-English UK GDPR DPA and sub-processor disclosure templates.
 - **[ticketwavehq.com/sovereignty](https://ticketwavehq.com/sovereignty)** - how TicketWave HQ applies this discipline to its own estate, exceptions included.
-- **[ticketwavehq.com](https://ticketwavehq.com)** - TicketWave HQ, who publish this list.
+- **[dacros.com/about](https://dacros.com/about)** - TicketWave HQ, who publish this list.
 - Your own regulator's guidance (the UK Information Commissioner's Office for the UK; your supervisory authority in the EEA) is always the authoritative source on transfers.
 
 ---
@@ -446,7 +446,7 @@ Open a pull request with the entry in the shape shown in [How to read an entry](
 
 ## Author
 
-Written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)), and published by [TicketWave HQ Ltd](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)). Security reports: see [`SECURITY.md`](SECURITY.md).
+Written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)), and published by [TicketWave HQ Ltd](https://dacros.com/about) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)). Security reports: see [`SECURITY.md`](SECURITY.md).
 
 ## Licence
 
